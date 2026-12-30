@@ -1,7 +1,8 @@
-<img width="150" height="150" alt="ntd" src="https://github.com/user-attachments/assets/fd0439ce-2743-4730-8209-8bd33b859a9d" />![Uploading n<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#08080c"/><path d="M16 48V16l32 32V16" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-td.svg…]()
-
+<img width="150" height="150" alt="ntd" src="https://github.com/user-attachments/assets/49439033-2ca3-4b1c-8e98-565da733d268" />
 <p align="center">
+  ![Up<svg xmlns="http://www.w3.org/2000/svg"
+loading ntd.svg…]()
+
   <img src="ntd.svg" width="128" alt="NTD logosu">
 </p>
 
