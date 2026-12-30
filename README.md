@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ntd.svg" width="128" alt="NTD logosu">
+  <img src="ntd_2.svg" width="128" alt="NTD logosu">
 </p>
 
 <h1 align="center">NTD Tarayıcı</h1>
