@@ -1,8 +1,8 @@
-<p align="center">
-  <img src
-=<img width="150" height="150" alt="ntd" src="https://github.com/user-attachments/assets/2fb2912b-e4e8-4736-a51c-0d42b9df778b" />
- width="128" alt="NTD logosu">
+<img width="150" height="150" alt="ntd" src="https://github.com/user-attachments/assets/871c46a6-f8d2-4ad4-868e-1586a2b2bd06" /><p align="center">
+  <img src=svg xmlns="http://www.w3.org/2000/svg"
+
 </p>
+
 <h1 align="center">NTD Tarayıcı</h1>
 
 <p align="center">
