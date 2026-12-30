@@ -1,12 +1,8 @@
-<img width="150" height="150" alt="ntd" src="https://github.com/user-attachments/assets/49439033-2ca3-4b1c-8e98-565da733d268" />
 <p align="center">
-  ![Up<svg xmlns="http://www.w3.org/2000/svg"
-loading ntd.svg…]()
-
   <img src="ntd.svg" width="128" alt="NTD logosu">
 </p>
 
-<h1 align="center">NTD Browser</h1>
+<h1 align="center">NTD Tarayıcı</h1>
 
 <p align="center">
   Rust ile yazılmış, Windows'un WebView2 (Chromium) motorunu kullanan küçük ve hafif bir tarayıcı.
@@ -111,31 +107,3 @@ Gerekenler: [Rust](https://rustup.rs) (stable, MSVC), Visual Studio Build Tools 
 ```bash
 cargo test
 cargo run --release
-```
-
-Kolay yol: `KUR.bat` dosyasına çift tıkla. Eksik araçları `winget` ile kurar, NTD'yi derler ve masaüstüne kısayol ekler.
-
-## Proje yapısı
-
-```
-├── src/
-│   ├── main.rs        Pencere, sekmeler ve komutlar
-│   ├── browser.rs     Adres çözümleme ve arama motorları
-│   ├── downloads.rs   İndirme yöneticisi
-│   ├── store.rs       Kalıcı veriler
-│   ├── vpn.rs         Proton VPN bağlantısı
-│   └── adblock.js     Reklam engelleyici
-├── ui/                Arayüz (HTML, CSS, JavaScript)
-├── assets/icons/      Simgeler
-├── Cargo.toml
-└── KUR.bat
-```
-
-## Sorun giderme
-
-| Sorun | Çözüm |
-|---|---|
-| Program hiç açılmıyor | WebView2 Runtime'ı kur |
-| "WebView2Loader.dll bulunamadı" | Zip'i tamamen ayıkla |
-| Siteler açılmıyor | Ayarlardan şifreli DNS'i kapatıp NTD'yi yeniden aç |
-| Görüntüde bozulma var | GPU modunu **Kapalı** yap ve NTD'yi yeniden aç |
