@@ -1,4 +1,4 @@
-<img width="150" height="150" alt="ntd" src="https://github.com/user-attachments/assets/871c46a6-f8d2-4ad4-868e-1586a2b2bd06" /><p align="center">
+<img width="128" height="150" alt="ntd" src="https://github.com/user-attachments/assets/871c46a6-f8d2-4ad4-868e-1586a2b2bd06" /><p align="center">
   <img src=svg xmlns="http://www.w3.org/2000/svg"
 
 </p>
